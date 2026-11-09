@@ -237,7 +237,7 @@ for url in feed_urls:
                 f"title={title!r}, link={link!r}, pubDate={pubdate!r}"
             )
 
-    print(f"✅ Usable articles collected from this feed: {feed_count}")
+    print(f"Usable articles collected from this feed: {feed_count}")
 
 # -----------------------------
 # Stop if nothing was collected
@@ -336,8 +336,8 @@ if output_dir:
 with open(output_file, "w", encoding="utf-8") as file:
     file.write(pretty_xml)
 
-print(f"✅ Generated: {output_file}")
-print(f"✅ Feed contains {len(items_list)} article(s).")
+print(f"Generated: {output_file}")
+print(f"Feed contains {len(items_list)} article(s).")
 
 if failed:
     print(f"⚠️ {failed} source feed(s) failed.")
