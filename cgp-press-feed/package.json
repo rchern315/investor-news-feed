@@ -1,0 +1,13 @@
+{
+  "name": "cgp-press-feed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serves the newest Central Garden & Pet press releases (from the IR RSS feed) as JSON for the central.com homepage.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
